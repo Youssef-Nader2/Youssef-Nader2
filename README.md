@@ -48,10 +48,12 @@ I'm a final-year Computer & Systems Engineering student focused on artificial in
 
 <div align="center">
 
-![GitHub activity stats](https://github-readme-stats.vercel.app/api?username=Youssef-Nader2&show_icons=true&theme=transparent&hide_border=true)
+![GitHub overview — public profile snapshot](./assets/github-overview.svg)
 
-![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Youssef-Nader2&layout=compact&theme=transparent&hide_border=true)
+![Primary languages of non-fork public project repositories](./assets/project-languages.svg)
 
 </div>
+
+_Statistics snapshot: 27 December 2026. For live activity, see the GitHub contribution graph below._
 
 [View my public repositories](https://github.com/Youssef-Nader2?tab=repositories)
