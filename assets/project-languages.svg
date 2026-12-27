@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="166" viewBox="0 0 500 166" role="img" aria-labelledby="title desc">
+<title id="title">Primary languages in non-fork public projects</title><desc id="desc">Python: 2 repositories; C: 1 repository. Counts are based on GitHub primary language, excluding forks and the profile repository, not code volume.</desc>
+<rect x="1" y="1" width="498" height="164" rx="13" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="22" y="31" font-size="18" font-weight="700" fill="#58a6ff">Primary project languages</text>
+<text x="22" y="52" font-size="11" fill="#a6b4c4">Non-fork public code repositories</text>
+<rect x="22" y="69" width="456" height="13" rx="6.5" fill="#7e8794"/>
+<path d="M28.5 69 H326 V82 H28.5 A6.5 6.5 0 0 1 22 75.5 A6.5 6.5 0 0 1 28.5 69Z" fill="#3572a5"/>
+<circle cx="28" cy="105" r="5" fill="#3572a5"/><text x="40" y="109" fill="#f0f6fc" font-size="13">Python · 2 repos</text>
+<circle cx="266" cy="105" r="5" fill="#7e8794"/><text x="278" y="109" fill="#f0f6fc" font-size="13">C · 1 repo</text>
+<text x="22" y="147" font-size="10" fill="#8b949e">Repository counts, not lines of code · 27 Dec 2026</text>
+</g></svg>
