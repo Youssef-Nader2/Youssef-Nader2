@@ -6,7 +6,7 @@
 
 Building intelligent systems and reliable software.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Youssef--Nader2-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Youssef-Nader2)
+[![GitHub](./assets/github-profile-badge.svg)](https://github.com/Youssef-Nader2)
 
 </div>
 
@@ -31,7 +31,7 @@ I'm a final-year Computer & Systems Engineering student focused on artificial in
 
 ### Backend & Databases
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-212F45?style=for-the-badge)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white) ![REST APIs](./assets/rest-apis-badge.svg)
 
 ### Cloud & Developer Tools
 
