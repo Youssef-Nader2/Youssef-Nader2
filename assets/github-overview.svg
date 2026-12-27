@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="220" viewBox="0 0 500 220" role="img" aria-labelledby="title desc">
+<title id="title">Youssef Nader Atia — GitHub overview</title><desc id="desc">9 public repositories including the profile, 3 non-fork project repositories, 5 forks, and 117 contributions in the preceding year observed December 27, 2026.</desc>
+<rect x="1" y="1" width="498" height="218" rx="13" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="22" y="31" font-size="18" font-weight="700" fill="#58a6ff">GitHub overview</text>
+<path d="M22 45 H478" stroke="#30363d"/>
+<text x="22" y="69" font-size="12" fill="#a6b4c4">Public repositories</text><text x="22" y="101" font-size="29" font-weight="700" fill="#f0f6fc">9</text>
+<text x="266" y="69" font-size="12" fill="#a6b4c4">Contributions · last year</text><text x="266" y="101" font-size="29" font-weight="700" fill="#3fb950">117</text>
+<path d="M22 116 H478" stroke="#30363d"/>
+<text x="22" y="139" font-size="12" fill="#a6b4c4">Non-fork project repos</text><text x="22" y="170" font-size="26" font-weight="700" fill="#f0f6fc">3</text>
+<text x="266" y="139" font-size="12" fill="#a6b4c4">Forked repositories</text><text x="266" y="170" font-size="26" font-weight="700" fill="#f0f6fc">5</text>
+<text x="22" y="201" font-size="10" fill="#8b949e">Public profile snapshot · 27 Dec 2026</text>
+</g></svg>
